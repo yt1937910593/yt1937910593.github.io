@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宁波易航机器人科技有限公司 - 工业机器人维修与自动化解决方案</title>
+    <meta name="description" content="工业机器人维修、工业机器人销售、机器人配件供应服务商，专注ABB、KUKA、FANUC、安川等品牌，提供24H快速响应服务。" />
+
+    <!-- Open Graph 标签 -->
+    <meta property="og:title" content="宁波易航机器人科技有限公司 - 工业机器人维修与自动化解决方案" />
+    <meta property="og:description" content="工业机器人维修、自动化升级解决方案提供商，300+客户案例，1000+维修项目，24H快速响应。" />
+    <meta property="og:image" content="https://你的域名/images/og-image.jpg" />
+    <meta property="og:url" content="https://你的域名/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <link rel="apple-touch-icon" href="./images/favicon.png" />
+
+    <!-- 结构化数据 -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "宁波易航机器人科技有限公司",
+            "url": "https://你的域名/",
+            "logo": "https://你的域名/images/logo.png",
+            "telephone": "+86-18057498201",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "宁波",
+                "addressRegion": "浙江",
+                "streetAddress": "高新区聚贤路1299号027幢办公室1F102室"
+            },
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+86-18057498201",
+                "contactType": "customer service",
+                "availableLanguage": "Chinese"
+            }
+        }
+    </script>
+
+    <style>
+        /* =======================
+           CSS 变量
+        ======================= */
+        :root {
+            --color-primary: #2563EB;
+            --color-accent: #06B6D4;
+            --color-highlight: #38BDF8;
+            --color-bg: #07111F;
+            --color-bg-light: rgba(255, 255, 255, 0.02);
+            --color-text: #CBD5E1;
+            --color-text-light: #E2E8F0;
+            --color-white: #fff;
+            --color-border: rgba(255, 255, 255, 0.08);
+            --color-border-hover: rgba(56, 189, 248, 0.35);
+            --color-card-bg: linear-gradient(180deg,
+                    rgba(255, 255, 255, 0.06),
+                    rgba(255, 255, 255, 0.03));
+            --gradient-primary: linear-gradient(135deg,
+                    var(--color-primary),
+                    var(--color-accent));
+            --gradient-icon-bg: linear-gradient(135deg,
+                    rgba(37, 99, 235, 0.2),
+                    rgba(6, 182, 212, 0.2));
+            --radius-sm: 12px;
+            --radius-md: 14px;
+            --radius-lg: 18px;
+            --radius-xl: 24px;
+            --transition-fast: 0.25s ease;
+            --transition-normal: 0.3s ease;
+            --navbar-height: 84px;
+            --font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+        }
+
+        /* =======================
+           RESET
+        ======================= */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: var(--navbar-height);
+        }
+
+        body {
+            font-family: var(--font-family);
+            background: var(--color-bg);
+            color: var(--color-white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        ul,
+        ol {
+            list-style: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        /* =======================
+           GLOBAL
+        ======================= */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        h1 {
+            font-size: 62px;
+            line-height: 1.15;
+            margin-bottom: 24px;
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        h3 {
+            font-weight: 600;
+        }
+
+        p {
+            line-height: 1.8;
+            color: var(--color-text);
+        }
+
+        .section-desc {
+            max-width: 720px;
+            margin: auto;
+            text-align: center;
+            margin-bottom: 60px;
+            font-size: 17px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* =======================
+           NAVBAR
+        ======================= */
+        .navbar {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 999;
+            background: rgba(7, 17, 31, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--color-border);
+            transition: background var(--transition-normal);
+        }
+
+        .nav-inner {
+            height: var(--navbar-height);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            height: 56px;
+            width: auto;
+        }
+
+        /* 主导航菜单：使用flex布局，li相对定位用于子菜单 */
+        .nav-menu {
+            display: flex;
+            gap: 4px;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-menu > li {
+            position: relative;
+        }
+
+        .nav-menu > li > a {
+            display: block;
+            color: var(--color-text-light);
+            font-size: 15px;
+            font-weight: 500;
+            padding: 10px 14px;
+            transition: color var(--transition-normal);
+            white-space: nowrap;
+            position: relative;
+            border-radius: 8px;
+        }
+
+        .nav-menu > li > a::after {
+            content: '';
+            position: absolute;
+            bottom: 6px;
+            left: 14px;
+            right: 14px;
+            width: 0;
+            height: 2px;
+            background: var(--color-highlight);
+            border-radius: 2px;
+            transition: width var(--transition-fast);
+            margin: 0 auto;
+        }
+
+        .nav-menu > li > a:hover::after,
+        .nav-menu > li > a:focus-visible::after {
+            width: calc(100% - 28px);
+        }
+
+        .nav-menu > li > a:hover,
+        .nav-menu > li > a:focus-visible {
+            color: var(--color-highlight);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* 下拉箭头指示器 */
+        .arrow-down {
+            display: inline-block;
+            margin-left: 4px;
+            font-size: 12px;
+            transition: transform var(--transition-fast);
+            vertical-align: middle;
+        }
+
+        .nav-menu > li:hover > a .arrow-down {
+            transform: rotate(180deg);
+        }
+
+        /* ⭐ 子菜单：核心展开动效（完全复刻旧版网站） */
+        .nav-menu .subnav {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 180px;
+            background: rgba(7, 17, 31, 0.96);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 8px 0;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+            z-index: 100;
+
+            /* 初始隐藏状态（透明度0，向下偏移10px） */
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+        }
+
+        /* 鼠标悬停时展开 */
+        .nav-menu li:hover > .subnav {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* 子菜单链接样式 */
+        .subnav li a {
+            display: block;
+            padding: 10px 24px;
+            color: #CBD5E1;
+            font-size: 14px;
+            font-weight: 400;
+            transition: background 0.2s ease, color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .subnav li a:hover {
+            background: rgba(56, 189, 248, 0.15);
+            color: #38BDF8;
+        }
+
+        .nav-btn {
+            padding: 14px 28px;
+            border: none;
+            border-radius: var(--radius-sm);
+            background: var(--gradient-primary);
+            color: var(--color-white);
+            font-weight: 700;
+            font-size: 15px;
+            cursor: pointer;
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+        }
+
+        /* 汉堡菜单 */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            width: 44px;
+            height: 44px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 8px;
+            transition: background var(--transition-fast);
+            flex-shrink: 0;
+            z-index: 1000;
+        }
+
+        .hamburger:hover {
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--color-white);
+            border-radius: 2px;
+            transition: transform var(--transition-fast), opacity var(--transition-fast);
+            transform-origin: center;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* =======================
+           MOBILE NAVIGATION
+        ======================= */
+        @media(max-width:768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: var(--navbar-height);
+                left: 0;
+                width: 100%;
+                flex-direction: column;
+                background: rgba(7, 17, 31, 0.96);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                padding: 20px 24px 28px;
+                gap: 6px;
+                border-bottom: 1px solid var(--color-border);
+                opacity: 0;
+                pointer-events: none;
+                transform: translateY(-12px);
+                transition: opacity var(--transition-normal), transform var(--transition-normal);
+                box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+                list-style: none;
+                overflow-y: auto;
+                max-height: 80vh;
+            }
+
+            .nav-menu.active {
+                opacity: 1;
+                pointer-events: all;
+                transform: translateY(0);
+            }
+
+            .nav-menu > li {
+                width: 100%;
+                position: static;
+            }
+
+            .nav-menu > li > a {
+                font-size: 16px;
+                padding: 12px 8px;
+                width: 100%;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            }
+
+            .nav-menu > li > a::after {
+                display: none;
+            }
+
+            /* 移动端子菜单：静态展开，取消隐藏状态 */
+            .nav-menu .subnav {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                background: transparent;
+                border: none;
+                padding: 0 0 0 20px;
+                box-shadow: none;
+                display: block;
+            }
+
+            .subnav li a {
+                padding: 10px 16px;
+                color: #94A3B8;
+                font-size: 15px;
+            }
+
+            .subnav li a:hover {
+                background: rgba(255, 255, 255, 0.05);
+                color: #38BDF8;
+            }
+
+            .arrow-down {
+                display: none;
+            }
+
+            .nav-btn {
+                display: none;
+            }
+        }
+
+        /* =======================
+           HERO
+        ======================= */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(rgba(7, 17, 31, 0.72),
+                    rgba(7, 17, 31, 0.82)),
+                url('./images/hero-banner.jpg') center/cover no-repeat;
+            padding-top: var(--navbar-height);
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .hero-sub {
+            color: var(--color-highlight);
+            font-weight: 700;
+            font-size: 15px;
+            letter-spacing: 0.08em;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 18px 36px;
+            border-radius: var(--radius-md);
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-normal);
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: var(--color-white);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(37, 99, 235, 0.4);
+        }
+
+        .btn-outline {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--color-white);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .hero-data {
+            margin-top: 60px;
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-data div {
+            text-align: center;
+        }
+
+        .hero-data strong {
+            display: block;
+            font-size: 40px;
+            color: var(--color-highlight);
+            font-weight: 800;
+        }
+
+        .hero-data span {
+            font-size: 14px;
+            color: var(--color-text);
+        }
+
+        /* =======================
+           CARDS
+        ======================= */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .card {
+            background: var(--color-card-bg);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-xl);
+            padding: 36px;
+            transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--color-border-hover);
+            box-shadow: 0 16px 40px rgba(56, 189, 248, 0.1);
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-icon-bg);
+            margin: 0 auto 24px;
+            transition: transform var(--transition-fast);
+        }
+
+        .card:hover .card-icon {
+            transform: scale(1.08);
+        }
+
+        .card-icon svg {
+            width: 34px;
+            height: 34px;
+        }
+
+        .card h3 {
+            margin-bottom: 16px;
+            font-size: 20px;
+        }
+
+        .card p {
+            font-size: 15px;
+        }
+
+        /* =======================
+           BRANDS
+        ======================= */
+        .brands {
+            background: var(--color-bg-light);
+        }
+
+        .brand-wrap {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .brand-wrap img {
+            height: 70px;
+            width: auto;
+            object-fit: contain;
+            filter: grayscale(100%) brightness(1.1);
+            opacity: 0.75;
+            transition: filter var(--transition-normal), opacity var(--transition-normal), transform var(--transition-fast);
+        }
+
+        .brand-wrap img:hover {
+            filter: none;
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        /* =======================
+           CTA
+        ======================= */
+        .cta {
+            background: linear-gradient(135deg,
+                    rgba(37, 99, 235, 0.12),
+                    rgba(6, 182, 212, 0.08));
+        }
+
+        .form {
+            max-width: 700px;
+            margin: 50px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form input,
+        .form textarea {
+            width: 100%;
+            padding: 18px;
+            border-radius: var(--radius-md);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border);
+            color: var(--color-white);
+            font-family: inherit;
+            font-size: 16px;
+            transition: border-color var(--transition-fast), background var(--transition-fast);
+            outline: none;
+        }
+
+        .form input::placeholder,
+        .form textarea::placeholder {
+            color: rgba(203, 213, 225, 0.5);
+        }
+
+        .form input:focus,
+        .form textarea:focus {
+            border-color: var(--color-highlight);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
+        }
+
+        .form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .form .btn {
+            align-self: stretch;
+        }
+
+        /* =======================
+           FOOTER
+        ======================= */
+        .footer {
+            padding: 60px 0;
+            border-top: 1px solid var(--color-border);
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .footer h3 {
+            margin-bottom: 16px;
+            font-size: 17px;
+            color: var(--color-white);
+        }
+
+        .footer p {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        .footer a[href^="tel"] {
+            color: var(--color-highlight);
+            transition: color var(--transition-fast);
+        }
+
+        .footer a[href^="tel"]:hover {
+            color: var(--color-white);
+        }
+
+        .footer address {
+            font-style: normal;
+            font-size: 14px;
+            color: var(--color-text);
+            line-height: 1.8;
+        }
+
+        /* =======================
+           FLOATING BUTTONS
+        ======================= */
+        .floating {
+            position: fixed;
+            right: 24px;
+            bottom: 80px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            z-index: 998;
+        }
+
+        .float-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-primary);
+            color: var(--color-white);
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+            box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+            border: none;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .float-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 8px 28px rgba(37, 99, 235, 0.45);
+        }
+
+        .float-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: var(--color-white);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .float-btn .tooltip {
+            position: absolute;
+            right: 64px;
+            background: rgba(0, 0, 0, 0.85);
+            color: var(--color-white);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            transform: translateX(8px);
+            transition: opacity var(--transition-fast), transform var(--transition-fast);
+        }
+
+        .float-btn:hover .tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* =======================
+           RESPONSIVE
+        ======================= */
+        @media(max-width:1024px) {
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            h1 {
+                font-size: 38px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 70px 0;
+            }
+
+            .section-desc {
+                margin-bottom: 40px;
+                font-size: 15px;
+            }
+
+            .grid-3 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                text-align: center;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                padding: 16px 28px;
+            }
+
+            .hero-data {
+                gap: 24px;
+                justify-content: center;
+            }
+
+            .hero-data strong {
+                font-size: 32px;
+            }
+
+            .brand-wrap {
+                gap: 32px;
+            }
+
+            .brand-wrap img {
+                height: 50px;
+            }
+
+            .card {
+                padding: 28px 20px;
+            }
+
+            .floating {
+                right: 12px;
+                bottom: 60px;
+                gap: 12px;
+            }
+
+            .float-btn {
+                width: 48px;
+                height: 48px;
+            }
+
+            .float-btn svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .float-btn .tooltip {
+                display: none;
+            }
+        }
+
+        @media(max-width:480px) {
+            h1 {
+                font-size: 30px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .hero-data {
+                gap: 16px;
+            }
+
+            .hero-data strong {
+                font-size: 26px;
+            }
+
+            .hero-data span {
+                font-size: 12px;
+            }
+
+            .container {
+                padding: 0 16px;
+            }
+
+            .card {
+                padding: 22px 16px;
+            }
+
+            .card-icon {
+                width: 56px;
+                height: 56px;
+                border-radius: 14px;
+            }
+
+            .card-icon svg {
+                width: 28px;
+                height: 28px;
+            }
+
+            .card h3 {
+                font-size: 18px;
+            }
+
+            .brand-wrap img {
+                height: 40px;
+            }
+        }
+
+        /* =======================
+           焦点可见样式
+        ======================= */
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 2px solid var(--color-highlight);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =======================
+         NAVBAR (带悬停下拉菜单)
+    ======================= -->
+    <header class="navbar" role="banner">
+        <div class="container nav-inner">
+            <div class="logo">
+                <a href="#home" aria-label="宁波易航机器人科技有限公司 - 返回首页">
+                    <img src="./images/logo.png" alt="易航机器人" width="200" height="56" />
+                </a>
+            </div>
+
+            <nav id="navMenu" role="navigation" aria-label="主导航">
+                <ul class="nav-menu">
+                    <li><a href="#home">首页</a></li>
+
+                    <!-- 带下拉菜单的导航项 -->
+
+                    <li>
+                        <a href="#about">公司简介 <span class="arrow-down">▼</span></a>
+                        <ul class="subnav">
+                            <li><a href="#about1">关于我们</a></li>
+                            <li><a href="#about2">联系我们</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#projects">机器人项目 <span class="arrow-down">▼</span></a>
+                        <ul class="subnav">
+                            <li><a href="#project1">产线改造</a></li>
+                            <li><a href="#project2">集成项目</a></li>
+                            <li><a href="#project3">非标应用</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#after-sales">机器人售后 <span class="arrow-down">▼</span></a>
+                        <ul class="subnav">
+                            <li><a href="#service1">机器人保养</a></li>
+                            <li><a href="#service2">机器人维修</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#sales">机器人销售 <span class="arrow-down">▼</span></a>
+                        <ul class="subnav">
+                            <li><a href="#sale1">ABB</a></li>
+                            <li><a href="#sale2">KUKA</a></li>
+                            <li><a href="#sale3">安川</a></li>
+                            <li><a href="#sale4">FANUC</a></li>
+                            <li><a href="#sale5">川崎</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#integration">机器人集成销售<span class="arrow-down">▼</span></a>
+                        <ul class="subnav">
+                            <li><a href="#integration1">ABB备件</a></li>
+                            <li><a href="#integration2">KUKA备件</a></li>
+                            <li><a href="#integration3">安川备件</a></li>
+                            <li><a href="#integration4">FANUC备件</a></li>
+                            <li><a href="#integration5">川崎备件</a></li>
+                            <li><a href="#integration6">工业机器人备件</a></li>
+                            <li><a href="#integration7">工控产品维修、替换</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#news">新闻中心</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-btn" type="button" onclick="document.getElementById('cta-form').scrollIntoView({behavior:'smooth'})">
+                获取报价
+            </button>
+
+            <button class="hamburger" id="hamburgerBtn" type="button" aria-label="菜单" aria-expanded="false" aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- =======================
+         MAIN CONTENT
+    ======================= -->
+    <main id="home">
+
+        <!-- HERO -->
+        <section class="hero" aria-labelledby="heroHeading">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-sub" aria-hidden="true">
+                        INDUSTRIAL ROBOT SOLUTION
+                    </div>
+                    <h1 id="heroHeading">
+                        工业机器人维修<br />
+                        自动化升级解决方案
+                    </h1>
+                    <p>
+                        专注ABB、KUKA、FANUC、安川等工业机器人维修、自动化改造、配件供应服务。
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" type="button" onclick="document.getElementById('cta-form').scrollIntoView({behavior:'smooth'})">
+                            免费故障诊断
+                        </button>
+                        <button class="btn btn-outline" type="button" onclick="document.getElementById('cta-form').scrollIntoView({behavior:'smooth'})">
+                            获取解决方案
+                        </button>
+                    </div>
+                    <div class="hero-data">
+                        <div>
+                            <strong>300+</strong>
+                            <span>客户案例</span>
+                        </div>
+                        <div>
+                            <strong>1000+</strong>
+                            <span>维修项目</span>
+                        </div>
+                        <div>
+                            <strong>24H</strong>
+                            <span>快速响应</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" aria-labelledby="servicesHeading">
+            <div class="container">
+                <h2 id="servicesHeading">核心服务</h2>
+                <p class="section-desc">
+                    提供工业机器人全生命周期服务
+                </p>
+                <div class="grid-3">
+                    <!-- 卡片1：机器人销售 -->
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="3" />
+                                <circle cx="12" cy="14" r="3" />
+                                <line x1="8" y1="14" x2="8" y2="14" stroke-width="2.5" />
+                                <line x1="16" y1="14" x2="16" y2="14" stroke-width="2.5" />
+                                <circle cx="8" cy="6" r="2" />
+                                <circle cx="16" cy="6" r="2" />
+                                <line x1="8" y1="4" x2="8" y2="2" />
+                                <line x1="16" y1="4" x2="16" y2="2" />
+                            </svg>
+                        </div>
+                        <h3>机器人销售</h3>
+                        <p>各大品牌多型号机器人销售，正品保障，快速交付。</p>
+                    </article>
+
+                    <!-- 卡片2：机器人维修 -->
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <circle cx="12" cy="12" r="4" />
+                                <line x1="12" y1="12" x2="12" y2="3" />
+                                <line x1="12" y1="12" x2="18.5" y2="5.5" />
+                                <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </div>
+                        <h3>机器人维修</h3>
+                        <p>解决报警、停机、精度异常等问题，快速恢复生产。</p>
+                    </article>
+
+                    <!-- 卡片3：配件供应 -->
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                                <line x1="12" y1="22.08" x2="12" y2="12" />
+                            </svg>
+                        </div>
+                        <h3>配件供应</h3>
+                        <p>提供原厂及替代配件，库存充足，快速发货。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- BRANDS -->
+        <section class="brands" id="brands" aria-labelledby="brandsHeading">
+            <div class="container">
+                <h2 id="brandsHeading">支持品牌</h2>
+                <p class="section-desc">
+                    多品牌机器人维修与技术支持
+                </p>
+                <div class="brand-wrap">
+                    <img src="./images/abb-logo.png" alt="ABB" width="140" height="70" loading="lazy" />
+                    <img src="./images/fanuc-logo.png" alt="FANUC" width="140" height="70" loading="lazy" />
+                    <img src="./images/kawasaki-logo.png" alt="KAWASAKI" width="140" height="70" loading="lazy" />
+                    <img src="./images/kuka-logo.png" alt="KUKA" width="140" height="70" loading="lazy" />
+                    <img src="./images/yaskawa-logo.png" alt="YASKAWA" width="140" height="70" loading="lazy" />
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta" id="cta-form" aria-labelledby="ctaHeading">
+            <div class="container">
+                <h2 id="ctaHeading">获取工业机器人解决方案</h2>
+                <p class="section-desc">
+                    工程师快速响应，为您量身定制最优方案
+                </p>
+                <form class="form" action="/submit" method="POST" novalidate>
+                    <label for="formName" class="sr-only">请输入姓名</label>
+                    <input type="text" id="formName" name="name" placeholder="请输入姓名" required autocomplete="name" />
+
+                    <label for="formPhone" class="sr-only">请输入联系电话</label>
+                    <input type="tel" id="formPhone" name="phone" placeholder="请输入联系电话" required autocomplete="tel" />
+
+                    <label for="formMessage" class="sr-only">请输入需求描述</label>
+                    <textarea id="formMessage" name="message" placeholder="请输入需求描述" required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        提交获取报价
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =======================
+         FOOTER
+    ======================= -->
+    <footer class="footer" id="contact" role="contentinfo">
+        <div class="container footer-grid">
+            <div>
+                <img src="./images/logo.png" alt="易航机器人" width="200" height="60" style="height:60px;width:auto;margin-bottom:20px;" />
+                <p>宁波易航机器人科技有限公司</p>
+                <p style="margin-top:8px;">&copy; <span id="currentYear"></span> 版权所有</p>
+            </div>
+            <div>
+                <h3>联系方式</h3>
+                <p>
+                    📞 <a href="tel:18057498201">18057498201</a>
+                </p>
+                <p>
+                    📞 <a href="tel:057486307819">0574-86307819</a>
+                </p>
+            </div>
+            <div>
+                <h3>地址</h3>
+                <address>
+                    浙江省宁波高新区聚贤路1299号<br />
+                    027幢办公室1F102室
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =======================
+         FLOATING BUTTONS
+    ======================= -->
+    <aside class="floating" aria-label="快捷操作">
+        <!-- 拨打电话 -->
+        <a href="tel:18057498201" class="float-btn" aria-label="拨打电话">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span class="tooltip">拨打电话</span>
+        </a>
+
+        <!-- 在线咨询 -->
+        <a href="#cta-form" class="float-btn" aria-label="在线咨询">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <span class="tooltip">在线咨询</span>
+        </a>
+
+    <!-- =======================
+         SCRIPTS
+    ======================= -->
+    <script>
+        // 汉堡菜单交互
+        (function() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const navMenu = document.getElementById('navMenu');
+
+            if (hamburgerBtn && navMenu) {
+                hamburgerBtn.addEventListener('click', function() {
+                    const navList = navMenu.querySelector('.nav-menu');
+                    if (!navList) return;
+                    const isActive = navList.classList.toggle('active');
+                    hamburgerBtn.classList.toggle('active');
+                    hamburgerBtn.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+                });
+
+                // 点击导航链接后关闭菜单（适用于移动端展开的ul）
+                const navLinks = navMenu.querySelectorAll('.nav-menu a');
+                navLinks.forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        const navList = navMenu.querySelector('.nav-menu');
+                        if (navList && navList.classList.contains('active')) {
+                            navList.classList.remove('active');
+                            hamburgerBtn.classList.remove('active');
+                            hamburgerBtn.setAttribute('aria-expanded', 'false');
+                        }
+                    });
+                });
+
+                // 点击页面其他区域关闭菜单
+                document.addEventListener('click', function(e) {
+                    if (!hamburgerBtn.contains(e.target) && !navMenu.contains(e.target)) {
+                        const navList = navMenu.querySelector('.nav-menu');
+                        if (navList && navList.classList.contains('active')) {
+                            navList.classList.remove('active');
+                            hamburgerBtn.classList.remove('active');
+                            hamburgerBtn.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+                });
+
+                // ESC键关闭菜单
+                document.addEventListener('keydown', function(e) {
+                    if (e.key === 'Escape') {
+                        const navList = navMenu.querySelector('.nav-menu');
+                        if (navList && navList.classList.contains('active')) {
+                            navList.classList.remove('active');
+                            hamburgerBtn.classList.remove('active');
+                            hamburgerBtn.setAttribute('aria-expanded', 'false');
+                            hamburgerBtn.focus();
+                        }
+                    }
+                });
+            }
+        })();
+
+        // 下载HTML文件功能
+        (function() {
+            const downloadBtn = document.getElementById('downloadBtn');
+            if (downloadBtn) {
+                downloadBtn.addEventListener('click', function() {
+                    try {
+                        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+                        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+                        const url = URL.createObjectURL(blob);
+                        const downloadLink = document.createElement('a');
+                        downloadLink.href = url;
+                        downloadLink.download = 'index.html';
+                        document.body.appendChild(downloadLink);
+                        downloadLink.click();
+                        document.body.removeChild(downloadLink);
+                        URL.revokeObjectURL(url);
+                        console.log('✅ HTML文件下载成功！');
+                    } catch (error) {
+                        console.error('❌ 下载失败：', error);
+                        alert('下载失败，请重试。');
+                    }
+                });
+            }
+        })();
+
+        // 动态设置版权年份
+        (function() {
+            const yearSpan = document.getElementById('currentYear');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+        })();
+
+        // 表单提交处理
+        (function() {
+            const form = document.querySelector('.form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    const name = form.querySelector('#formName').value.trim();
+                    const phone = form.querySelector('#formPhone').value.trim();
+                    const message = form.querySelector('#formMessage').value.trim();
+
+                    if (!name || !phone || !message) {
+                        e.preventDefault();
+                        alert('请填写所有必填字段。');
+                        return;
+                    }
+
+                    const phoneRegex = /^[\d\s\-+()]{7,20}$/;
+                    if (!phoneRegex.test(phone)) {
+                        e.preventDefault();
+                        alert('请输入有效的联系电话。');
+                        return;
+                    }
+
+                    if (form.getAttribute('action') === '/submit') {
+                        e.preventDefault();
+                        alert('表单演示：姓名-' + name + '，电话-' + phone + '。\n请将action属性替换为实际的后端接口地址。');
+                    }
+                });
+            }
+        })();
+    </script>
+
+</body>
+</html>
